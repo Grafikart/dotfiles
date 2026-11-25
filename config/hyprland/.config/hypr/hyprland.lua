@@ -10,7 +10,7 @@ require("keybindings")
 hl.on("hyprland.start", function()
     -- exec-once = nm-applet &
     hl.exec_cmd("waybar")
-    hl.exec_cmd("wlsunset -l 48.8666 -L 2.33")
+    hl.exec_cmd("hyprsunset")
     hl.exec_cmd("hyprpaper")
     -- Auth
     -- exec-once = gnome-keyring-daemon --start --components=pkcs11,secrets,ssh

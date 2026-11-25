@@ -55,6 +55,7 @@ Cet inventaire reprend les paquets conserv√©s dans les listes ci-dessous. Les r√
 | `hyprpaper` | a blazing fast wayland wallpaper utility with IPC controls |
 | `hyprpicker` | A wlroots-compatible Wayland color picker that does not suck |
 | `hyprpolkitagent` | Simple polkit authentication agent for Hyprland, written in QT/QML |
+| `hyprsunset` | Scheduled night light for Hyprland |
 | `kitty` | A modern, hackable, featureful, OpenGL-based terminal emulator |
 | `lxappearance` | Feature-rich GTK theme switcher of the LXDE Desktop |
 | `network-manager-applet` | Applet for managing network connections |
@@ -72,7 +73,6 @@ Cet inventaire reprend les paquets conserv√©s dans les listes ci-dessous. Les r√
 | `waybar` | Highly customizable Wayland bar for Sway and Wlroots based compositors |
 | `wl-clipboard` | Command-line copy/paste utilities for Wayland |
 | `wlogout` | Logout menu for wayland |
-| `wlsunset` | Day/night gamma adjustments for Wayland compositors |
 
 ## misc
 
