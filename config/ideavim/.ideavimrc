@@ -23,6 +23,7 @@ set matchpairs+=<:>
 set matchit
 set timeoutlen=2000
 set functiontextobj
+" set iskeyword+=-_
 
 " File navigation
 nmap <leader>f <action>(GotoFile)
@@ -53,5 +54,6 @@ map <C-Left> <C-w>h
 " Surround
 vmap <leader>ss :action SurroundWithEmmet<CR>
 nmap <leader>ss ^vg_:action SurroundWithEmmet<CR>
+nmap <leader>u :action Unwrap<CR>
 
 xnoremap r y:%s/<C-r>0//gc<Left><Left><Left>

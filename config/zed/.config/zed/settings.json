@@ -1,10 +1,14 @@
 {
-  "diff_view_style": "split",
+  "diff_view_style": "unified",
+  "snippet_sort_order": "bottom",
   "cli_default_open_behavior": "new_window",
+  "show_signature_help_after_edits": false,
   "agent": {
-    "sidebar_side": "right",
+    "threads_sidebar": {
+      "position": "right"
+    },
     "favorite_models": [],
-    "model_parameters": []
+    "model_parameters": [],
   },
   "edit_predictions": {
     "provider": "zed",
@@ -22,7 +26,7 @@
   "agent_servers": {
     "codex-acp": {
       "default_config_options": {
-        "model": "gpt-5.6-terra"
+        "model": "gpt-6.2-sol",
       },
       "type": "registry",
     },
@@ -45,8 +49,9 @@
     "diagnostics": false,
     "metrics": false,
   },
-  "format_on_save": "on",
+  "format_on_save": "off",
   "autosave": "on_focus_change",
+  "mouse_wheel_zoom": true,
   "code_actions_on_format": {
     "source.organizeImports": true,
   },

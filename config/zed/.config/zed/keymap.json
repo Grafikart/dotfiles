@@ -1,6 +1,13 @@
 [
   {
-    "context": "Editor && !menu",
+    "context": "ProjectPanel",
+    "bindings": {
+      "delete": ["project_panel::Trash", { "skip_prompt": true }],
+      "cmd-backspace": ["project_panel::Trash", { "skip_prompt": true }],
+    },
+  },
+  {
+    "context": "Editor",
     "bindings": {
       "shift shift": "project_symbols::Toggle",
       "ctrl-c": "editor::Copy", // vim default: return to normal mode
@@ -34,10 +41,10 @@
       "ctrl-r": "search::ToggleReplace",
       "ctrl-shift-d": "editor::SelectAllMatches",
       "ctrl-shift-o": "editor::RevealInFileManager",
-      "alt-&": "workspace::ToggleLeftDock",
-      "alt-é": "workspace::ToggleRightDock",
+      "alt-&": "project_panel::Toggle",
+      "alt-é": "agent::Toggle",
       "alt-enter": "editor::ToggleCodeActions",
-      "ctrl-k": "git_panel::OpenMenu",
+      "ctrl-k": "git_panel::Toggle",
     },
   },
 ]

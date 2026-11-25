@@ -1,9 +1,9 @@
 -- Port of monitors.conf.
 -- See https://wiki.hyprland.org/Configuring/Monitors/
-hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@60", position = "0x0", scale = 1 })
-hl.monitor({ output = "DP-1", mode = "3840x2560@60", position = "1920x0", scale = 1.6 })
-hl.monitor({ output = "DP-2", mode = "2560x1440@60", position = "4320x0", scale = 1, vrr = 2 })
-hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto" })
+hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@60", position = "0x0", scale = 1, supports_hdr = -1 })
+hl.monitor({ output = "DP-1", mode = "3840x2560@60", position = "1920x0", scale = 1.6, supports_hdr = -1 })
+hl.monitor({ output = "DP-2", mode = "2560x1440@60", position = "4320x0", scale = 1, vrr = 2, supports_hdr = -1 })
+hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto", supports_hdr = -1 })
 
 -- See https://wiki.hyprland.org/Configuring/Workspace-Rules/ for workspace rules
 -- Place workspaces on specific monitors

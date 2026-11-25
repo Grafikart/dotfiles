@@ -5,33 +5,7 @@
     "output": "DP-1",
     "modules-left": ["hyprland/workspaces"],
     "modules-center": [],
-    "modules-right": ["mpd", "custom/shutdown", "tray"],
-    "mpd": {
-      "format": "{stateIcon} {consumeIcon}{randomIcon}{repeatIcon}{singleIcon}{artist} - {album} - {title} ({elapsedTime:%M:%S}/{totalTime:%M:%S}) ⸨{songPosition}|{queueLength}⸩ {volume}% ",
-      "format-disconnected": "Disconnected ",
-      "format-stopped": "{consumeIcon}{randomIcon}{repeatIcon}{singleIcon}Stopped ",
-      "unknown-tag": "N/A",
-      "interval": 5,
-      "consume-icons": {
-        "on": " ",
-      },
-      "random-icons": {
-        "off": "<span color=\"#f53c3c\"></span> ",
-        "on": " ",
-      },
-      "repeat-icons": {
-        "on": " ",
-      },
-      "single-icons": {
-        "on": "1 ",
-      },
-      "state-icons": {
-        "paused": "",
-        "playing": "",
-      },
-      "tooltip-format": "MPD (connected)",
-      "tooltip-format-disconnected": "MPD (disconnected)",
-    },
+    "modules-right": ["custom/shutdown", "tray"],
     "tray": {
       // "icon-size": 21,
       "spacing": 10,
