@@ -50,11 +50,11 @@ Cet inventaire reprend les paquets conserv√©s dans les listes ci-dessous. Les r√
 | `feh` | Fast and light imlib2-based image viewer |
 | `file-roller` | Create and modify archives |
 | `gnome-keyring` | Stores passwords and encryption keys |
-| `grim` | Screenshot utility for Wayland |
 | `hyprland` | a highly customizable dynamic tiling Wayland compositor |
 | `hyprpaper` | a blazing fast wayland wallpaper utility with IPC controls |
 | `hyprpicker` | A wlroots-compatible Wayland color picker that does not suck |
 | `hyprpolkitagent` | Simple polkit authentication agent for Hyprland, written in QT/QML |
+| `hyprshot` | Hyprland screenshot utility |
 | `hyprsunset` | Scheduled night light for Hyprland |
 | `kitty` | A modern, hackable, featureful, OpenGL-based terminal emulator |
 | `lxappearance` | Feature-rich GTK theme switcher of the LXDE Desktop |

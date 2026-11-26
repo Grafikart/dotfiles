@@ -16,8 +16,7 @@ hl.bind(main_mod .. " + SHIFT + E", hl.dsp.exit())
 hl.bind(main_mod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(main_mod .. " + SHIFT + Q", hl.dsp.window.close({}))
 hl.bind("CTRL + ALT + W", hl.dsp.exec_cmd("~/.config/hypr/toggle-waybar.sh"))
--- hl.bind("Print", hl.dsp.exec_cmd("flameshot gui"))
-hl.bind("Print", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy'))
+hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
 
 -- Media keys: `locked` preserves the former bindl behavior.
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1.4 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true })
